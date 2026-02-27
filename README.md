@@ -11,7 +11,7 @@ graph TD
     C --> D[2. Web Service: Google Search for Websites];
     D --> E[3. Web Service: Scrape Website Content];
     E --> F{4. AI Validation & Enrichment};
-    F -- "Efficient Strategy" --> G[Process Content (Single Pass)];
+    F -- "Efficient Strategy" --> G["Process Content (Single Pass)"];
     F -- "Thorough Strategy" --> H[Validate Website Legitimacy];
     H --> I[Extract Firm Details];
     I --> J[Find Contacts];
